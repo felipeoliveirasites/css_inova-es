@@ -1,0 +1,12 @@
+div {
+    &.icone-camera{
+        width: 200px;
+        height: 100px;
+        background-color: red;
+    }
+    & .icone-menor{
+        background-color: blue;
+        width: 40px;
+        height: 40px;
+    }
+}
